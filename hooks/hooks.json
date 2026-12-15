@@ -1,0 +1,28 @@
+{
+  "description": "rules-review: note each code file edited in a session, and ask for one rules review before Claude stops.",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write|NotebookEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}/skills/rules-review/scripts/hook.sh\" track",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}/skills/rules-review/scripts/hook.sh\" gate",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

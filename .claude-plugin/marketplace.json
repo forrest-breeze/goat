@@ -1,0 +1,13 @@
+{
+  "name": "goat",
+  "owner": {
+    "name": "forrest-breeze"
+  },
+  "plugins": [
+    {
+      "name": "goat",
+      "source": "./",
+      "description": "A small Claude Code stack: grill, delegate, rules-review and sec-triage, with the hook and agent that rules-review needs."
+    }
+  ]
+}

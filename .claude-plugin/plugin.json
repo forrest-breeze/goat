@@ -1,0 +1,10 @@
+{
+  "name": "goat",
+  "version": "0.1.0",
+  "description": "A small Claude Code stack: ask before big builds (grill), split work across subagents (delegate), check edits against written rules after every turn (rules-review), and run scoped security reviews (sec-triage).",
+  "author": {
+    "name": "forrest-breeze"
+  },
+  "repository": "https://github.com/forrest-breeze/goat",
+  "license": "MIT"
+}
